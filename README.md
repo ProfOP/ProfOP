@@ -14,7 +14,7 @@
 
 - 🎓 **Education:** B.Tech in Computer Science and Engineering (AI) at Manipal Institute of Technology, Bengaluru (Expected May 2027)
 - 🔬 **Focus Areas:** Multimodal AI, Natural Language Processing, Graph Machine Learning, RAG Pipelines, and High-Performance Systems
-- 🛠️ **Current Work:** AI/ML Intern at HCLTech building **TruthLens AI** for fake-news, claim verification, and image-manipulation detection
+- 🧭 **Currently Exploring:** AI/ML engineering, full-stack development, and opportunities to build reliable intelligent systems
 - 📍 **Location:** Bengaluru, India
 
 ---
@@ -39,7 +39,7 @@
 
 | Project | Focus & Domain | Status | Codebase |
 | :--- | :--- | :---: | :---: |
-| **TruthLens AI** | End-to-end multimodal fake-news, claim verification, and image-manipulation detection with DistilBERT, Sentence Transformers, EfficientNet-B0, FAISS, SHAP, and Grad-CAM. | 🚀 Active Internship | [Repository →](https://github.com/ProfOP/TruthLens) |
+| **TruthLens AI** | End-to-end multimodal fake-news, claim verification, and image-manipulation detection with DistilBERT, Sentence Transformers, EfficientNet-B0, FAISS, SHAP, and Grad-CAM. | 🧪 Personal Project | [Repository →](https://github.com/ProfOP/TruthLens) |
 
 ---
 
